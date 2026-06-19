@@ -13,7 +13,11 @@
 </a> &nbsp;&nbsp;
 
 <a href="mailto:hueltech@live.com" title="E-mail">
-  <img src="https://img.icons8.com/?size=100&id=9N3LO52MKuiT&format=png&color=000000" alt="E-mail" width="42" height="42" />
+  <img src="https://img.icons8.com/?size=100&id=xLIkjgcmFOsC&format=png&color=000000" alt="E-mail" width="42" height="42" />
+</a> &nbsp;&nbsp;
+
+<a href="https://chatgpt.com/g/g-693f2b27b3f48191a772b08cfa2ed98f-testdesign-ai" title="TestDesign AI">
+  <img src="https://img.icons8.com/?size=100&id=bqBDyembTAOT&format=png&color=000000" alt="TestDesign AI" width="42" height="42" />
 </a> &nbsp;&nbsp;
 
 </br>
