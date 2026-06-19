@@ -12,7 +12,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="42" height="42" />
 </a> &nbsp;&nbsp;
 
-<a href="mailto:h.freitas16@yahoo.com.br" title="E-mail">
+<a href="mailto:hueltech@live.com" title="E-mail">
   <img src="https://img.icons8.com/?size=100&id=9N3LO52MKuiT&format=png&color=000000" alt="E-mail" width="42" height="42" />
 </a> &nbsp;&nbsp;
 
